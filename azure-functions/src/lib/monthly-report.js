@@ -51,6 +51,8 @@ async function saveSettings(body) {
 const ages={nippers:'Nippers (5–13)', 'nippers (5–13)':'Nippers (5–13)', 'nippers (5-13)':'Nippers (5–13)', youth:'Youth (13–18)', 'youth (13–18)':'Youth (13–18)', 'youth (13-18)':'Youth (13–18)', adults:'Adults (18+)', 'adults (18+)':'Adults (18+)', families:'Families', 'all ages':'All ages'};
 const interests={nippers:'Nippers','lifesaving-patrols':'Lifesaving / patrols','lifesaving / patrols':'Lifesaving / patrols','lifesaving & patrols':'Lifesaving / patrols','surf-sports':'Surf sports','surf sports':'Surf sports',training:'Training',volunteering:'Volunteering',community:'Community',inclusive:'Inclusive programs','inclusive programs':'Inclusive programs','silver-salties':'Silver Salties','silver salties':'Silver Salties'};
 Object.assign(interests,{'lifesaving and patrols':'Lifesaving / patrols','training and new skills':'Training','community involvement':'Community','inclusive-programs':'Inclusive programs'});
+for(const key of ['training','training and new skills','gain new training and skills'])interests[key]='Gain new training and skills';
+for(const key of ['trainer-assessor','become a trainer and/or assessor'])interests[key]='Become a trainer and/or assessor';
 function aggregate(rows) {
   const result={total:0,unclassified:0,clubs:{},ages:{},interests:{},failed:0};
   const add=(group,key)=>group[key]=(group[key]||0)+1;

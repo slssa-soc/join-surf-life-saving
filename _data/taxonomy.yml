@@ -15,7 +15,9 @@ interests:
   - id: nippers
     label: Nippers
   - id: training
-    label: Training and new skills
+    label: Gain new training and skills
+  - id: trainer-assessor
+    label: Become a trainer and/or assessor
   - id: volunteering
     label: Volunteering
   - id: community

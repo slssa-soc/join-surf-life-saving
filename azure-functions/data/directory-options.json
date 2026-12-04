@@ -120,7 +120,11 @@
     },
     {
       "id": "training",
-      "label": "Training and new skills"
+      "label": "Gain new training and skills"
+    },
+    {
+      "id": "trainer-assessor",
+      "label": "Become a trainer and/or assessor"
     },
     {
       "id": "volunteering",
